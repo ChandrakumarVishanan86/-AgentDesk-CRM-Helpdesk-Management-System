@@ -443,6 +443,8 @@ The main goal of AgentDesk is to provide a centralized and user-friendly platfor
 By combining customer management, ticket tracking, agent management, and lead monitoring, AgentDesk aims to improve operational organization and simplify helpdesk workflows.
 
 ⸻
+👨‍💻 Author
+Chandrakumar Vishanan (SLIATE)
 
 <p align="center">
   <strong>🎫 AgentDesk – Simplifying Customer Support & Management</strong>
