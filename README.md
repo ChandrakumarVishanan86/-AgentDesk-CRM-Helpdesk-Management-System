@@ -1,108 +1,171 @@
-🎫 AgentDesk – CRM & Helpdesk Management System
+🎫 AgentDesk
+
+AI-Powered Customer Support & Helpdesk Management System
 
 <p align="center">
-  <strong>A Modern Customer Relationship Management & Helpdesk Platform</strong>
+  <strong>Smart Customer Support. Multilingual Communication. Human Assistance.</strong>
 </p>
 <p align="center">
-  Built with Laravel 11, PHP 8.3, MySQL, and Tailwind CSS
+  Built with Laravel • MySQL • PHP • Claude API
 </p>
 
 ⸻
 
-📌 Project Overview
+📌 1. Project Overview
 
-AgentDesk is a modern CRM (Customer Relationship Management) and Helpdesk Management System designed to simplify customer support operations and business communication.
+AgentDesk is an AI-powered Customer Relationship Management (CRM) and Helpdesk Management System designed especially for small businesses.
 
-The system provides a centralized platform for managing customer support tickets, agents, customer information, leads, and follow-ups.
+The platform provides an intelligent customer support agent that answers customer questions using information from the business owner’s own knowledge base.
 
-It helps organizations organize customer requests, monitor support activities, assign responsibilities, and improve overall workflow efficiency.
+It supports three languages:
 
-The project was developed using Laravel 11 and MySQL and configured to run locally on a Windows environment using Laragon.
+* English
+* Tamil
+* Sinhala
 
-⸻
+When the AI agent cannot confidently answer a question, it can escalate the conversation by creating a support ticket for a human team member.
 
-✨ Key Features
+AgentDesk also provides a transparent AI trace system that allows business owners to inspect the steps behind each response, including knowledge searches, matching results, tool usage and response generation.
 
-Feature	Description
-📊 Dashboard	Displays total tickets, open tickets, closed tickets, and agents.
-🎫 Ticket Management	Create, assign, update priorities, and close support tickets.
-👨‍💻 Agent Management	Add, edit, view, and delete support agents.
-👥 Customer Management	Manage customer information and view customer history.
-🎯 Lead Management	Track potential customers and monitor lead statuses.
-🔍 Search & Filtering	Filter tickets by status, priority, and assigned agent.
-🔐 Authentication	Secure login, registration, and logout functionality.
-📱 Responsive Design	User-friendly interface for desktop and mobile devices.
+The application is developed using Laravel and MySQL and runs locally on Windows using Laragon.
 
 ⸻
 
-🛠️ Technology Stack
+✨ 2. Key Features
 
-Technology	Version / Usage
-Laravel	11
-PHP	8.3.37
-MySQL	8
-HTML5	Frontend Structure
-Tailwind CSS	UI Styling
-Alpine.js	Frontend Interactivity
-Composer	2.10.3
+🤖 AI Customer Support Agent
+
+* Automatically responds to customer questions.
+* Supports English, Tamil and Sinhala.
+* Uses the business owner’s knowledge base.
+* Integrates with the Claude API.
+* Supports offline mode without an API key.
+* Escalates questions that require human assistance.
+
+🧠 Knowledge Base Management
+
+* Add business information and answers manually.
+* Upload or paste .txt, .md and .csv documents.
+* Automatically split documents into searchable notes.
+* Retrieve relevant information when answering customers.
+* Improve the agent’s knowledge over time.
+
+🔍 AI Trace & Transparency
+
+* View the steps behind every AI response.
+* See which knowledge entries were searched.
+* Inspect matching scores.
+* View tools executed during a conversation.
+* Understand how the final response was generated.
+
+🎫 Ticket Management
+
+* Automatically create tickets for unanswered questions.
+* Track ticket status and priority.
+* Allow human team members to handle escalated requests.
+* Organize customer support activities.
+
+📥 Human Support Inbox
+
+* View customer conversations.
+* Take over conversations from the AI agent.
+* Reply directly as a human support representative.
+* Return conversations to the AI agent.
+* Close completed conversations.
+* Display human replies in the customer chat.
+
+👥 Customer & Lead Management
+
+* Capture potential customer information.
+* Track customer leads.
+* Manage support conversations.
+* Monitor lead statuses.
+* Export lead information as CSV.
+
+📊 Dashboard & Learning
+
+* View support activities from a centralized dashboard.
+* Identify questions the agent could not answer.
+* Collect unanswered questions.
+* Add new knowledge to improve future responses.
+
+💬 Customer Chat & Website Integration
+
+* Dedicated customer chat page.
+* Shareable customer chat link.
+* Website chat bubble integration.
+* Simple embed code available through Settings.
+
+⸻
+
+🛠️ 3. Technology Stack
+
+Technology	Purpose
+Laravel 11	Backend Framework
+PHP 8.3	Server-side Programming
+MySQL	Database Management
+Claude API	AI-powered Responses
+HTML5	Page Structure
+CSS3	UI Design and Styling
+JavaScript	Frontend Interactivity
+Blade	Laravel Template Engine
+Composer	PHP Dependency Management
 Laragon	Local Development Environment
 Apache	Web Server
-Windows	10 / 11
+
+Frontend approach: Plain CSS and JavaScript. No separate frontend build step is required.
 
 ⸻
 
-📋 System Requirements
+📋 4. System Requirements
 
-Before installing AgentDesk, ensure that the following requirements are available:
+Before installing AgentDesk, make sure your computer has:
 
-* Windows 10 or Windows 11
-* Laragon Full Version
-* PHP 8.3 or higher (compatible version)
-* Composer 2.x
-* MySQL 8 or compatible version
-* Stable internet connection for dependency installation
-* Sufficient disk space for Laravel packages
+* Windows 10 or Windows 11.
+* Laragon installed.
+* PHP 8.2 or higher.
+* Composer installed.
+* MySQL database server.
+* Stable internet connection for initial installation.
+* Anthropic API key for Claude-powered responses (optional).
 
 ⸻
 
-🚀 Installation & Setup Guide
+🚀 5. Installation & Setup Guide (Laragon)
 
-Follow these steps to install and run AgentDesk on your local machine.
+Follow these steps to install and run AgentDesk on Windows using Laragon.
 
 Step 1 – Install Laragon
 
-1. Download Laragon Full from the official website.
-2. Install Laragon on your Windows computer.
-3. Open Laragon.
-4. Click Start All.
-5. Make sure Apache and MySQL are running.
-6. Open the Laragon Terminal.
+1. Download and install Laragon.
+2. Open Laragon.
+3. Click Start All.
+4. Wait until Apache and MySQL are running.
+5. Open the Laragon Terminal.
 
 Step 2 – Verify PHP and Composer
 
-Run the following commands:
+Execute the following commands:
 
 php -v
 composer -V
 
-Expected environment versions:
+Make sure PHP 8.2 or higher and Composer are available.
 
-PHP 8.3.37
-Composer version 2.10.3
+Step 3 – Move the Project Folder
 
-Step 3 – Place the Project Folder
-
-Move the downloaded AgentDesk project folder into:
+Place the AgentDesk project inside the Laragon web directory:
 
 D:\laragon\www\AgentDesk
 
-The project directory should contain:
+The main directory should contain:
 
 AgentDesk/
 ├── setup.bat
+├── setup.sh
 └── README.md
 
-Step 4 – Run the Automatic Setup Script
+Step 4 – Run the Automatic Setup
 
 Open Laragon Terminal and execute:
 
@@ -111,59 +174,98 @@ setup.bat
 
 The setup script automatically performs the following operations:
 
-1. Creates a MySQL database named agentdesk.
-2. Creates a new Laravel application inside agentdesk-app.
-3. Generates and configures the .env file.
-4. Installs Laravel dependencies using Composer.
-5. Runs database migrations.
-6. Inserts sample data using database seeders.
-7. Generates the Laravel application key.
+1. Creates the MySQL database named agentdesk.
+2. Installs a fresh Laravel application inside agentdesk-app.
+3. Copies the AgentDesk application files into the Laravel project.
+4. Configures the environment settings.
+5. Installs the required Composer dependencies.
+6. Creates the required database tables.
+7. Inserts demonstration data.
+8. Prepares the application for local execution.
 
-Note: The installation time depends on your internet connection and system performance.
+Wait until the installation process finishes.
 
-Wait until the setup process finishes successfully.
+Important: The setup script should be executed only once for the initial installation. Do not delete your existing application or database without backing up important data.
 
 Step 5 – Start the Application
 
-Navigate to the Laravel application directory:
+Open the Laravel application directory:
 
-cd agentdesk-app
+cd D:\laragon\www\AgentDesk\agentdesk-app
 
-Start the Laravel development server:
+Start the development server:
 
 php artisan serve
 
-Open your browser and visit:
+Open your browser:
 
-Local Development URL:
+Application URL
 
 http://localhost:8000
 
-Laragon Pretty URL:
+Step 6 – Login to AgentDesk
 
-http://agentdesk-app.test
+Use the following demonstration account:
 
-The Pretty URL requires the appropriate Laragon virtual host configuration.
-
-Step 6 – Login to the System
-
-Use the following default credentials if they are configured in the database seeder:
-
-Field	Default Value
-Email	admin@agentdesk.com
+Field	Value
+Email	demo@agentdesk.test
 Password	password
 
-Important: Change the default password before using the system in a shared or production environment.
+Demo Customer Chat:
+
+http://localhost:8000/a/lanka-phone-fix
+
+These credentials are intended for local demonstration purposes. Change the password before any public deployment.
 
 ⸻
 
-🗄️ Database Configuration
+🤖 6. Configure Claude AI Integration
 
-AgentDesk uses MySQL as its primary database.
+AgentDesk supports two operating modes.
 
-The database configuration is stored in the Laravel .env file.
+Mode 1 – Offline Mode
 
-Example configuration:
+When an Anthropic API key is not configured, AgentDesk operates in offline mode.
+
+In this mode:
+
+* The agent searches the business knowledge base.
+* It retrieves relevant notes.
+* It answers using information directly from those notes.
+* It can hand unanswered questions to the human support team.
+
+Mode 2 – Claude AI Mode
+
+Claude integration allows the agent to generate more natural and contextual responses.
+
+Configuration Steps:
+
+1. Create an Anthropic account.
+2. Generate an API key from the Anthropic Console.
+3. Open the Laravel application’s .env file.
+
+Add the following configuration:
+
+ANTHROPIC_API_KEY=your-api-key-here
+
+4. Save the file.
+5. Clear the Laravel configuration cache:
+
+php artisan config:clear
+
+6. Open AgentDesk and check the Settings page.
+
+The application should display the current operating mode.
+
+Security Note: Never upload your Anthropic API key or .env file to GitHub.
+
+⸻
+
+🗄️ 7. Database Configuration
+
+AgentDesk uses MySQL for storing application information.
+
+Example database configuration:
 
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -172,43 +274,51 @@ DB_DATABASE=agentdesk
 DB_USERNAME=root
 DB_PASSWORD=
 
-Laragon commonly uses the root account with an empty password by default.
-
-If your MySQL configuration is different, update the .env file accordingly.
+Update these values if your Laragon MySQL configuration uses different credentials.
 
 Accessing the Database
 
 1. Open Laragon.
 2. Click Database.
 3. Open HeidiSQL.
-4. Connect to the MySQL server.
+4. Connect to MySQL.
 5. Select the agentdesk database.
 
 ⸻
 
-📁 Project Directory Structure
+📁 8. Project Directory Structure
+
+The main Laravel application is organized into the following directories:
 
 AgentDesk/
 │
 ├── setup.bat
-│
+├── setup.sh
 ├── README.md
 │
 └── agentdesk-app/
     │
     ├── app/
-    │   ├── Models/
+    │   ├── Services/
+    │   │   ├── AgentService.php
+    │   │   ├── KnowledgeSearch.php
+    │   │   └── ClaudeClient.php
+    │   │
     │   └── Http/
     │       └── Controllers/
+    │
+    ├── config/
+    │   └── agentdesk.php
     │
     ├── database/
     │   ├── migrations/
     │   └── seeders/
+    │       └── AgentDeskSeeder.php
     │
     ├── public/
     │   ├── css/
-    │   ├── js/
-    │   └── images/
+    │   │   └── agentdesk.css
+    │   └── js/
     │
     ├── resources/
     │   └── views/
@@ -217,126 +327,58 @@ AgentDesk/
     │   └── web.php
     │
     ├── storage/
-    │
     ├── vendor/
-    │
     ├── .env
-    │
     └── artisan
 
-Note: The structure above represents the main Laravel application directories. Additional files and folders may exist depending on the installed packages and project configuration.
+Note: This represents the main application structure. Some additional Laravel files and directories may exist.
 
 ⸻
 
-▶️ Running the Project
+🔧 9. Important Application Files
 
-There are two ways to run AgentDesk.
-
-Option 1 – Using Laragon
-
-1. Open Laragon.
-2. Click Start All.
-3. Make sure Apache and MySQL are running.
-4. Open your browser.
-5. Visit:
-
-http://agentdesk-app.test
-
-Option 2 – Using Laravel Artisan
-
-Open Laragon Terminal and execute:
-
-cd D:\laragon\www\AgentDesk\agentdesk-app
-php artisan serve
-
-Then visit:
-
-http://localhost:8000
-
-To stop the development server, press:
-
-Ctrl + C
+File	Responsibility
+AgentService.php	Main AI agent workflow and tool execution
+KnowledgeSearch.php	Knowledge searching and document splitting
+ClaudeClient.php	Communication with the Claude Messages API
+AgentDeskSeeder.php	Creates demonstration business data
+agentdesk.php	Agent configuration and confidence settings
+Controllers/	Handles dashboard, knowledge, inbox, tickets, leads, settings and customer chat
+resources/views/	Blade templates and application pages
+agentdesk.css	Main application design system
+public/js/	Chat widget and frontend JavaScript
 
 ⸻
 
-🔧 Problems Encountered & Solutions
+🔄 10. How the AI Agent Works
 
-During the initial setup and configuration of AgentDesk, several technical issues were encountered. The following sections document the problems and the solutions applied.
+AgentDesk follows a tool-based workflow to process customer questions.
 
-Problem 01 – SSL Certificate Error (cURL Error 60)
+Agent Workflow
 
-Error Message:
+1. A customer sends a message through the chat interface.
+2. The agent receives the message.
+3. The knowledge search service searches the business owner’s notes.
+4. Relevant information is identified.
+5. Claude can use the available tools to process the request.
+6. The agent generates an answer when sufficient information is available.
+7. If human assistance is required, a support ticket is created.
+8. The system records the execution trace for transparency.
 
-curl error 60: SSL certificate problem:
-unable to get local issuer certificate
-Failed to download repo.packagist.org/packages.json
+Available AI Tools
 
-Cause:
+Tool	Function
+search_knowledge	Searches the business knowledge base
+create_ticket	Creates a customer support ticket
+capture_lead	Captures potential customer information
 
-Composer could not establish a trusted SSL connection while downloading Laravel dependencies. Antivirus network filtering and certificate configuration were investigated as possible causes.
-
-Solution Applied:
-
-1. Checked the antivirus SSL and network protection settings.
-2. Reviewed the PHP and Composer certificate configuration.
-3. Removed the incomplete agentdesk-app installation.
-4. Retried the setup process after correcting the connection issue.
-5. Verified that Composer could download the required packages.
-
-Problem 02 – Connection Timeout (cURL Error 28)
-
-Error Message:
-
-curl error 28: Connection timed out
-Failed to download repo.packagist.org
-
-Cause:
-
-The connection to Packagist was timing out during dependency installation. Unstable internet connectivity and network filtering were investigated.
-
-Solution Applied:
-
-1. Checked the internet connection.
-2. Tested network connectivity using:
-
-ping repo.packagist.org
-
-3. Reviewed antivirus firewall settings.
-4. Retried the Composer installation.
-5. Used a mobile hotspot when the Wi-Fi connection was unstable.
-6. Waited for the dependency installation to finish.
-
-Problem 03 – setup.bat Not Running
-
-Problem:
-
-The setup.bat script did not execute when the command was entered from the www directory.
-
-Cause:
-
-The terminal was not pointing to the directory containing the setup script.
-
-Solution Applied:
-
-Navigated to the correct project directory:
-
-cd D:\laragon\www\AgentDesk
-
-Then executed:
-
-setup.bat
-
-Lesson Learned:
-
-Always verify the current working directory before executing project setup scripts.
+The trace receipt records the actions taken during the conversation.
 
 ⸻
 
-💻 Useful Laravel Commands
+💻 11. Useful Laravel Commands
 
-The following commands are useful for maintaining and managing the AgentDesk application.
-
-Server Management
+Start the Development Server
 
 php artisan serve
 
@@ -356,99 +398,189 @@ Run Migrations with Sample Data
 
 php artisan migrate --seed
 
-Reset Database and Run Seeders
+Reset Database
 
 php artisan migrate:fresh --seed
 
 Warning: This command deletes existing database tables and their data before recreating them.
 
-Create a Controller
+⸻
 
-php artisan make:controller TicketController
+🔒 12. Security & Privacy Considerations
 
-Create a Model with Migration
+AgentDesk includes several security-related design measures:
 
-php artisan make:model Ticket -m
+* Customer messages and knowledge notes are treated as data rather than trusted instructions.
+* The AI system prompt instructs the agent to ignore instructions embedded in customer-provided content.
+* Customer chat requests are rate limited by IP address.
+* Conversations use randomly generated 32-character tokens.
+* Dashboard queries are scoped to the authenticated user’s business.
+* CSV exports neutralize potentially dangerous spreadsheet formula prefixes.
+* Environment variables are stored in .env.
+
+Before Production Deployment
+
+* Remove or change the demonstration account credentials.
+* Set APP_DEBUG=false.
+* Configure HTTPS.
+* Protect API keys and database credentials.
+* Review authentication and authorization settings.
+* Configure appropriate backups.
+* Review CSRF protection and the embedded chat endpoint security.
+* Test all public endpoints and access permissions.
 
 ⸻
 
-🔒 Security Considerations
+🧪 13. Testing & Verification
 
-Security is an important aspect of any CRM and Helpdesk Management System.
+After installation, verify the main application functions:
 
-* Never upload the .env file to a public GitHub repository.
-* Never expose your Laravel APP_KEY.
-* Avoid using default administrator credentials in production.
-* Use strong database passwords.
-* Keep Laravel and Composer dependencies updated.
-* Configure proper user authentication and authorization.
-* Do not disable antivirus or firewall protection permanently.
-* Use HTTPS when deploying the application to a live server.
-
-⸻
-
-🧪 Testing & Verification
-
-After installation, verify that the following functions are working correctly:
-
-* [ ]	Application opens successfully.
-* [ ]	Administrator can log in.
-* [ ]	Dashboard statistics are displayed.
-* [ ]	Tickets can be created and updated.
-* [ ]	Agents can be managed.
-* [ ]	Customer records can be managed.
-* [ ]	Leads can be created and tracked.
-* [ ]	Search and filtering work correctly.
-* [ ]	Logout functionality works.
-* [ ]	Database records are stored correctly.
+* [ ]	Application starts successfully.
+* [ ]	Demo login works.
+* [ ]	Dashboard displays correctly.
+* [ ]	Customer chat page opens.
+* [ ]	Knowledge notes can be added.
+* [ ]	Document upload works.
+* [ ]	Knowledge search returns relevant results.
+* [ ]	Offline agent mode works.
+* [ ]	Claude integration works when configured.
+* [ ]	AI trace receipts are displayed.
+* [ ]	Support tickets can be created.
+* [ ]	Human inbox functions correctly.
+* [ ]	Leads can be captured.
+* [ ]	CSV export works.
+* [ ]	Website chat bubble can be embedded.
 
 ⸻
 
-👨‍💻 Project Information
+🛠️ 14. Troubleshooting
 
-Detail	Information
+Problem 01 – PHP Version Error
+
+Possible Cause: The terminal is using an older PHP version.
+
+Solution:
+
+1. Open Laragon.
+2. Check the selected PHP version.
+3. Configure the appropriate PHP directory in the Windows PATH.
+4. Open a new terminal.
+5. Verify using:
+
+php -v
+
+Problem 02 – Composer SSL Error (cURL Error 60)
+
+Error:
+
+cURL error 60:
+SSL certificate problem:
+unable to get local issuer certificate
+
+Solution:
+
+1. Download the CA certificate bundle from:
+    https://curl.se/ca/cacert.pem
+2. Save the certificate file in a suitable location.
+3. Open the active PHP php.ini.
+4. Configure the certificate path:
+
+curl.cainfo = "C:\path\to\cacert.pem"
+openssl.cafile = "C:\path\to\cacert.pem"
+
+5. Save the file.
+6. Restart Laragon.
+7. Retry the Composer installation.
+
+Problem 03 – Database Connection Error
+
+Possible Cause: MySQL is stopped or database credentials are incorrect.
+
+Solution:
+
+1. Start MySQL from Laragon.
+2. Check the database name.
+3. Verify the .env configuration.
+4. Clear the configuration cache:
+
+php artisan config:clear
+
+Problem 04 – Application Configuration Not Updating
+
+Solution:
+
+Run:
+
+php artisan optimize:clear
+
+Restart the Laravel development server.
+
+⸻
+
+🚀 15. Future Improvements
+
+The following features are potential future enhancements for AgentDesk:
+
+* Email notifications when new support tickets are created.
+* Semantic search using vector embeddings.
+* PDF document upload and knowledge extraction.
+* WhatsApp customer support integration.
+* Advanced analytics and reporting.
+* Improved AI response evaluation.
+* Additional business management features.
+
+⸻
+
+📊 16. Project Status & Testing
+
+The project documentation reports the following development checks:
+
+* PHP syntax checking.
+* Blade template directive validation.
+* Route name validation.
+* Knowledge search and document splitting tests.
+* Main interface rendering and browser review.
+
+Important: A complete Laravel installation and end-to-end execution could not be performed in the original development environment. Therefore, the first full installation and execution must be verified on the local machine.
+
+⸻
+
+👨‍💻 17. Project Information
+
+Category	Details
 Project Name	AgentDesk
-Project Type	CRM & Helpdesk Management System
+Project Type	AI-Powered CRM & Helpdesk System
 Backend Framework	Laravel 11
-Programming Language	PHP 8.3
+Programming Language	PHP
 Database	MySQL
-Frontend	Blade, Tailwind CSS, Alpine.js
-Development Environment	Laragon
+AI Integration	Anthropic Claude API
+Frontend	Blade, HTML, CSS, JavaScript
+Local Server	Laragon
 Operating System	Windows
-Development Date	December 2026
+Supported Languages	English, Tamil, Sinhala
 
 ⸻
 
-📞 Troubleshooting Checklist
+🎯 18. Project Objective
 
-If AgentDesk does not start correctly, check the following:
+The primary objective of AgentDesk is to make customer support easier, faster and more organized for small businesses.
 
-1. Is Laragon running?
-2. Are Apache and MySQL services started?
-3. Is the correct PHP version selected?
-4. Is Composer installed and working?
-5. Is the database named agentdesk available?
-6. Are the database credentials correct in .env?
-7. Are you executing commands from the correct directory?
-8. Is your internet connection stable during installation?
-9. Have all Composer dependencies been installed?
-10. Have the database migrations completed successfully?
+By combining AI-powered communication, business-specific knowledge retrieval, transparent response tracing and human support escalation, the platform provides a practical solution for modern customer service management.
+
+AgentDesk aims to reduce repetitive support work while ensuring customers can still receive assistance from human team members whenever necessary.
 
 ⸻
 
-🎯 Project Goal
 
-The main goal of AgentDesk is to provide a centralized and user-friendly platform for managing customer support activities and business relationships.
-
-By combining customer management, ticket tracking, agent management, and lead monitoring, AgentDesk aims to improve operational organization and simplify helpdesk workflows.
-
-⸻
 👨‍💻 Author
 Chandrakumar Vishanan (SLIATE)
 
 <p align="center">
-  <strong>🎫 AgentDesk – Simplifying Customer Support & Management</strong>
+  <strong>🎫 AgentDesk</strong>
 </p>
 <p align="center">
-  Developed with Laravel ❤️
+  Intelligent Customer Support • Multilingual AI • Human Assistance
+</p>
+<p align="center">
+  <em>Built with Laravel and powered by AI.</em>
 </p>
